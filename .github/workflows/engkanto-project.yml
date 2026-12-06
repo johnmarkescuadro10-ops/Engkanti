@@ -14,7 +14,7 @@ on:
       composition:
         description: "Main video composition ID from src/Root.tsx"
         required: true
-        default: "YOUR_COMPOSITION_ID"
+        default: "HorrorShort"
 
 jobs:
   render-chunks:
