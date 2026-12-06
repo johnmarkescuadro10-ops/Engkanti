@@ -40,11 +40,8 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Download and extract engkanto-short-project.zip
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Extract engkanto-short-project.zip
         run: |
-          gh release download v1.0 -p "engkanto-short-project.zip" -D .
           unzip -o engkanto-short-project.zip -d .
 
       - name: Install dependencies and render chunk ${{ matrix.chunk }}
