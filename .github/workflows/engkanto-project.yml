@@ -14,7 +14,7 @@ on:
       composition:
         description: "Main video composition ID from src/Root.tsx"
         required: true
-        default: "REPLACE_COMPOSITION_ID"
+        default: "YOUR_COMPOSITION_ID"
 
 jobs:
   render-chunks:
@@ -24,13 +24,13 @@ jobs:
       matrix:
         include:
           - chunk: "0"
-            frames: "0-REPLACE_CHUNK0_END"
+            frames: "0-299"
           - chunk: "1"
-            frames: "REPLACE_CHUNK1_START-REPLACE_CHUNK1_END"
+            frames: "300-599"
           - chunk: "2"
-            frames: "REPLACE_CHUNK2_START-REPLACE_CHUNK2_END"
+            frames: "600-899"
           - chunk: "3"
-            frames: "REPLACE_CHUNK3_START-REPLACE_LAST_FRAME"
+            frames: "900-1199"
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
